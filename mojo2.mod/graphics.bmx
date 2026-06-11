@@ -31,6 +31,8 @@ Import brl.pixmap
 Import brl.filesystem
 Import brl.system
 Import brl.Graphics
+Import Collections.StringMap
+Import Collections.IntMap
 Import "math3d.bmx"
 Import "glutil.bmx"
 Import "glslparser.bmx"
